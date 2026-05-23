@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./ynab-curl *)",
+      "Bash(./scripts/ynab-curl *)",
+      "Bash(* > /tmp/*)",
+      "Bash(ls *)",
+      "Bash(ls)",
+      "Bash(cat *)",
+      "Bash(find *)",
+      "Bash(jq *)",
+      "Bash(wc *)",
+      "Bash(echo *)",
+      "Bash(pwd)",
+      "Bash(which *)",
+      "Bash(python3 *)",
+      "Bash(* > C:/Users/copej/AppData/Local/Temp/*)",
+      "Bash(bash *)"
+    ]
+  }
+}

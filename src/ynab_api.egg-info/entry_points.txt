@@ -1,0 +1,2 @@
+[console_scripts]
+run-match = ynab_api.run_match:main
